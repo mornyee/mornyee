@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://fbi.cults3d.com/uploaders/38585045/illustration-file/66a96886-eb52-4298-b6c7-c9ed04467475/h.jpg" />
+<img src="https://images.cults3d.com/ES3LR3qSkUT47-TazM_VabzUaR8=/516x516/filters:no_upscale():format(webp)/https://fbi.cults3d.com/uploaders/38585045/illustration-file/fe3bb6ec-a44b-4a80-86fd-e4309225306e/j.jpg" />
 
 </div>
 
