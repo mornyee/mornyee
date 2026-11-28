@@ -8,8 +8,7 @@
 *Exploring the intersection of computer science, mathematics, and physical sciences.*
 
 <br/>
-
-<img src="https://images.cults3d.com/ES3LR3qSkUT47-TazM_VabzUaR8=/516x516/filters:no_upscale():format(webp)/https://fbi.cults3d.com/uploaders/38585045/illustration-file/fe3bb6ec-a44b-4a80-86fd-e4309225306e/j.jpg" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/7f707767-e15f-4951-b639-8f634bd5380e" />
 
 </div>
 
