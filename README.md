@@ -13,7 +13,7 @@
   <img width="300" height="300"
        src="https://github.com/user-attachments/assets/7f707767-e15f-4951-b639-8f634bd5380e"/>
 
-  <img src="./ezgif-2f0ef11d5f4c3205.mp4" width="300">
+   <img src=/ezgif-2f0ef11d5f4c3205.mp4"/>
 </div>
 
 ---
