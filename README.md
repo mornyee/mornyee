@@ -70,6 +70,7 @@ I enjoy exploring complex problems, developing software, and connecting ideas ac
 - Machine Learning
 - Data Structures & Algorithms
 - Computational Science
+- Databases
 
 ---
 
