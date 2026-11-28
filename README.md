@@ -1,20 +1,30 @@
-
 <div align="center">
 
-# Hello world, I am Adrian.
+# Hello world, I am Adrian 👋
 
-### Aspiring Engineer · Developer  
+### Aspiring Engineer · Developer
 
 *Exploring the intersection of computer science, mathematics, and physical sciences.*
 
 <br/>
-<div align="left">
 
+## ⚔️ Featured Project: Fantasy Sword
+
+<table>
   <tr>
-    <td><img width="400" height="800" src="Screenshot 2026-11-28 162207.png"/></td> inspiration        
-    <td><img width="300" height="400" src="Screenshot 2026-11-28 154131.png"/></td> <<< my 3d model
+    <th width="50%">✨ Inspiration</th>
+    <th width="50%">🛠️ My 3D Model</th>
   </tr>
-
+  <tr>
+    <td align="center">
+      <img width="100%" src="Screenshot%202026-11-28%20162207.png" alt="Glowing curved sword used as inspiration"/>
+    </td>
+    <td align="center">
+      <img width="75%" src="Screenshot%202026-11-28%20154131.png" alt="Grey 3D model of the sword"/>
+    </td>
+  </tr>
+  <tr>
+  <table></table>
 
 
 
