@@ -8,13 +8,17 @@
 *Exploring the intersection of computer science, mathematics, and physical sciences.*
 
 <br/>
-
 <div align="left">
-  <img width="300" height="300"
-       src="https://github.com/user-attachments/assets/7f707767-e15f-4951-b639-8f634bd5380e"/>
 
-   <img src=/ezgif-2f0ef11d5f4c3205.mp4"/>
-</div>
+  <tr>
+    <td><img width="400" height="800" src="Screenshot 2026-11-28 162207.png"/></td> inspiration        
+    <td><img width="300" height="400" src="Screenshot 2026-11-28 154131.png"/></td> <<< my 3d model
+  </tr>
+
+
+
+
+   
 
 ---
 
