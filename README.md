@@ -8,7 +8,7 @@
 
 <br/>
 
-## ⚔️ Featured Project: Fantasy Sword
+## ⚔️ 3D Modeling: Starfield Calibrator (Wuthering Waves)
 
 <table>
   <tr>
