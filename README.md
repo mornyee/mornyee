@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Adrian
+# Hi there, I am Adrian.
 
 ### Aspiring Engineer · Developer · Lifelong Learner
 
