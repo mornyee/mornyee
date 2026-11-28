@@ -2,7 +2,7 @@
 
 # Hello world, I am Adrian 👋
 
-### Aspiring Engineer · Developer
+### Aspiring Mechatronic Engineer · Developer
 
 *Exploring the intersection of computer science, mathematics, and physical sciences.*
 
