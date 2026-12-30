@@ -79,7 +79,5 @@ I enjoy exploring complex problems, developing software, and connecting ideas ac
 
 
 
-<div align="center">
 
 
-</div>
