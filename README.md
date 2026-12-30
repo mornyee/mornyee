@@ -67,7 +67,7 @@ I enjoy exploring complex problems, developing software, and connecting ideas ac
 
 ## Languages
 
-<div align="center">
+<div>
 
 | Language | Proficiency |
 |:---:|:---:|
