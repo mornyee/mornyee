@@ -78,16 +78,6 @@ I enjoy exploring complex problems, developing software, and connecting ideas ac
 </div>
 
 
-## Currently Exploring
-
-- Advanced Mathematics & Physics
-- Robotics and Engineering Systems
-- Machine Learning
-- Data Structures & Algorithms
-- Computational Science
-- Databases
-
----
 
 <div align="center">
 
